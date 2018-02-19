@@ -1,12 +1,12 @@
------------------- SIMPLE DB ABSTRACTION LAYER ------------------
------------------------------------------------------------------
+# SIMPLE DB ABSTRACTION LAYER
 # SUPPORTED DATABASES: Mysql, Oracle
-------------------------------------------------------
-# -------- HOW TO USE? -------- #
+# HOW TO USE?
+
 Just include/require the DB.php file into your project and create a object of the wanted database.
-# -------- CONFIG (config/config.php) -------- #
+# CONFIG (config/config.php) 
 The Config class holds the configurations possible for the API.
-    # ERROR MANAGEMENT
+
+    - ERROR MANAGEMENT
         · The API provides you two basic ways of managing erros due to incorrect use of the API function and/or DB errors.
         · Using Exceptions
             Whenever an error is find, a DBException is raised. In the Config class set -- exception_style = true
